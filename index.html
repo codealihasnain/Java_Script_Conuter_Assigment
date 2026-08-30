@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tasbeeh Counter</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f6ff;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .counter {
+            background-color: white;
+            width: 350px;
+            padding: 30px;
+            text-align: center;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px #ccc;
+        }
+
+        h1 {
+            color: blue;
+            margin-bottom: 25px;
+        }
+
+        #count {
+            font-size: 60px;
+            color: blue;
+            margin-bottom: 25px;
+        }
+
+        .count-btn {
+            width: 180px;
+            height: 70px;
+            background-color: blue;
+            color: white;
+            border: none;
+       
+            font-size: 22px;
+            cursor: pointer;
+        }
+
+        .count-btn:hover {
+            background-color: darkblue;
+        }
+
+        .reset-btn {
+            margin-top: 25px;
+            padding: 10px 25px;
+            background-color: white;
+            color: blue;
+            border: 2px solid blue;
+            border-radius: 5px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+
+        .reset-btn:hover {
+            background-color: blue;
+            color: white;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="counter">
+
+        <h1>Tasbeeh Counter</h1>
+
+        <div id="count">0</div>
+
+        <button class="count-btn" onclick="increaseCount()">
+            Count
+        </button>
+
+        <br>
+
+        <button class="reset-btn" onclick="resetCount()">
+            Reset
+        </button>
+
+    </div>
+
+
+    <script>
+
+        let count = 0;
+
+        function increaseCount() {
+            count++;
+            document.getElementById("count").textContent = count;
+        }
+
+        function resetCount() {
+            count = 0;
+            document.getElementById("count").textContent = count;
+        }
+
+    </script>
+
+</body>
+</html>
